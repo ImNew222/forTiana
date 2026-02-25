@@ -1,0 +1,153 @@
+<!--
+  ============================================================
+  EXAMPLE 2: PROFILE / ABOUT ME PAGE
+  ============================================================
+  This matches IMAGE 2 from your exam:
+  - Header:  "HEADER"
+  - Left:    Heading, Paragraph, Link (bulleted list)
+  - Right:   *HOBBIES, *LIKES, *IMG (pink/magenta text + image)
+  - Footer:  Description text
+  
+  SAME layout as the Contact page — only the content changed!
+  ============================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <!-- Reusing the exact same CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!-- ============================
+         HEADER
+         ============================ -->
+        <header class="site-header">
+            <h1>Header</h1>
+        </header>
+
+        <!-- ============================
+         TWO-COLUMN CONTENT
+         ============================ -->
+        <main class="content">
+
+            <!-- LEFT COLUMN: Bulleted list (Heading, Paragraph, Link) -->
+            <section class="left-col">
+                <!--
+          Here we use <ul class="content-list"> for a BULLETED list.
+          Compare this to the Contact page which used <ul class="nav-links">.
+          
+          Same HTML element (<ul>), different CSS class → different styling.
+          This is the POWER of CSS classes: same structure, different look.
+        -->
+                <ul class="content-list">
+                    <li>
+                        <strong>Heading</strong>
+                        <!--
+              <strong> makes text bold AND signals that it's important.
+              It's different from <b> which is bold but has no extra meaning.
+              Always prefer <strong> over <b> for important text.
+            -->
+                    </li>
+                    <li>
+                        <strong>Paragraph</strong>
+                        <p class="col-paragraph">
+                            This is a sample paragraph. You can put any text here
+                            to describe yourself, your project, or your topic.
+                        </p>
+                    </li>
+                    <li>
+                        <a href="https://example.com" target="_blank">
+                            <strong>Link</strong>
+                        </a>
+                        <!--
+              target="_blank"  opens the link in a NEW TAB.
+              Without it, the link replaces the current page.
+              
+              Common target values:
+                _blank  = new tab
+                _self   = same tab (default)
+            -->
+                    </li>
+                </ul>
+            </section>
+
+            <!-- RIGHT COLUMN: Highlighted text + image -->
+            <section class="right-col">
+                <!--
+          Using the .highlight-text class for the pink/magenta text
+          that appears in Image 2.
+        -->
+                <div class="highlight-text">
+                    <!--
+            <div> is a generic container with NO semantic meaning.
+            We use it here just to group and style these lines together.
+            If the content had a specific meaning (like navigation),
+            we'd use a semantic element instead.
+          -->
+                    <p>*HOBBIES</p>
+                    <p>- Reading books</p>
+                    <p>- Playing basketball</p>
+                    <p>- Coding websites</p>
+                    <br>
+                    <!--
+            <br> = line break. Forces a new line.
+            Use sparingly! In most cases, separate <p> tags or
+            CSS margin is a cleaner way to create spacing.
+          -->
+                    <p>*LIKES</p>
+                    <p>- Pizza</p>
+                    <p>- Sunsets</p>
+                    <p>- Good music</p>
+                    <br>
+                    <p>*IMG</p>
+                </div>
+
+                <!--
+          <img> displays an image.
+          - src="..."  = the path or URL to the image file
+          - alt="..."  = text shown if the image fails to load,
+                         AND read aloud by screen readers.
+                         ALWAYS include alt text for accessibility!
+          - width="..."  = sets the display width (optional but helpful)
+          
+          <img> is SELF-CLOSING — no </img> needed.
+          
+          For the exam, you can use a placeholder image URL like below,
+          or put your own image file in the same folder and reference it:
+          <img src="myphoto.jpg" alt="My photo" width="200">
+        -->
+                <img src="https://via.placeholder.com/200x150?text=Your+Image" alt="Profile picture placeholder"
+                    width="200" style="margin-top: 10px; border: 2px solid #000;">
+                <!--
+          style="..."  is an INLINE STYLE — CSS written directly on one element.
+          It overrides the external stylesheet for this element only.
+          
+          Use inline styles sparingly! External CSS (style.css) is better
+          because you can change styles in one place for many elements.
+          We're using inline style here just to show you it exists.
+        -->
+            </section>
+
+        </main>
+
+        <!-- ============================
+         FOOTER
+         ============================ -->
+        <footer class="site-footer">
+            <h2>Footer</h2>
+            <p>Describe what is this website all about</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

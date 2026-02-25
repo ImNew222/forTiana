@@ -1,0 +1,152 @@
+<!--
+  ============================================================
+  EXAMPLE 1: CONTACT CONTAINER PAGE
+  ============================================================
+  This matches IMAGE 1 from your exam:
+  - Header:  "CONTACT CONTAINER"
+  - Left:    5 navigation links
+  - Right:   A form + paragraph
+  - Footer:  Description text
+  
+  Notice how the structure is IDENTICAL to index.html (the template).
+  Only the CONTENT inside each section changed!
+  ============================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Container</title>
+    <!-- Same CSS file — the layout is reusable! -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!-- ============================
+         HEADER — "Contact Container"
+         ============================ -->
+        <header class="site-header">
+            <h1>Contact Container</h1>
+            <!-- 
+        Just changed the text inside <h1>.
+        Everything else stays the same.
+      -->
+        </header>
+
+        <!-- ============================
+         TWO-COLUMN CONTENT
+         ============================ -->
+        <main class="content">
+
+            <!-- LEFT COLUMN: Navigation Links -->
+            <section class="left-col">
+                <!--
+          <nav> is a SEMANTIC element for navigation.
+          It tells the browser "these are navigation links."
+          
+          Inside <nav>, we use:
+            <ul>  = unordered list (a list without numbers)
+            <li>  = list item
+            <a>   = anchor / hyperlink
+          
+          WHY a list?  Because a group of links IS a list of items.
+          Screen readers announce "navigation with 5 items" — very helpful
+          for visually impaired users.
+        -->
+                <nav>
+                    <ul class="nav-links">
+                        <li>
+                            <a href="#">Link1</a>
+                            <!-- 
+                href="#"  is a placeholder link that goes nowhere.
+                In a real site, you'd put the actual URL:
+                href="about.html" or href="https://example.com"
+              -->
+                        </li>
+                        <li><a href="#">Link2</a></li>
+                        <li><a href="#">Link3</a></li>
+                        <li><a href="#">Link4</a></li>
+                        <li><a href="#">Link5</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <!-- RIGHT COLUMN: Form + Paragraph -->
+            <section class="right-col">
+                <!--
+          <form> groups input fields together.
+          When the user clicks "Submit," the browser can
+          send the data to a server (action="..." attribute).
+          
+          For exam practice, we don't need a real server.
+          The important thing is the HTML structure.
+        -->
+                <form class="content-form">
+                    <!--
+            <label> describes what an input is for.
+            "for" attribute matches the input's "id" — this links them.
+            Clicking the label focuses the input (accessibility feature!).
+          -->
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <!--
+            <input> is a SELF-CLOSING tag (no </input> needed).
+            type="text"  = a single-line text box
+            id="name"    = unique identifier (matches label's "for")
+            name="name"  = the key sent with the form data
+            placeholder  = gray hint text shown when the field is empty
+          -->
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                    <!--
+            type="email"  = same text box, but the browser validates
+            that it looks like a valid email address.
+          -->
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Enter your message"></textarea>
+                    <!--
+            <textarea> = multi-line text box (unlike <input> which is single-line).
+            rows="3"   = shows 3 lines tall by default.
+            NOTE: <textarea> is NOT self-closing — it needs </textarea>.
+          -->
+
+                    <button type="submit">Submit</button>
+                    <!--
+            type="submit"  tells the browser this button submits the form.
+            Other types: "button" (does nothing by default), "reset" (clears form).
+          -->
+                </form>
+
+                <p class="col-paragraph">
+                    This is a paragraph describing additional information about the contact form.
+                    You can reach out to us using the form above.
+                </p>
+                <!--
+          <p> = paragraph element.
+          Browsers add vertical spacing before and after <p> by default.
+          We reset that in our CSS and control it with margin ourselves.
+        -->
+            </section>
+
+        </main>
+
+        <!-- ============================
+         FOOTER
+         ============================ -->
+        <footer class="site-footer">
+            <h2>Footer</h2>
+            <p>Describe what is this website all about</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

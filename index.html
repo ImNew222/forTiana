@@ -1,0 +1,196 @@
+<!--
+  ============================================================
+  REUSABLE EXAM LAYOUT — BLANK TEMPLATE
+  ============================================================
+  HOW TO USE THIS FILE:
+  1. Copy this file and rename it (e.g., "mypage.html").
+  2. Replace every "CHANGE ME" with your actual content.
+  3. Open the file in your browser to see the result.
+  4. The layout stays the same — only the content changes!
+  ============================================================
+-->
+
+<!-- 
+  <!DOCTYPE html>  tells the browser "this is an HTML5 document."
+  Without it, the browser enters "quirks mode" and may render things wrong.
+  ALWAYS put this on the very first line.
+-->
+<!DOCTYPE html>
+
+<!-- 
+  <html lang="en">  is the ROOT element — everything goes inside it.
+  lang="en" tells the browser the page is in English.
+  This helps screen readers pronounce words correctly.
+-->
+<html lang="en">
+
+<!-- 
+  ========================
+  <head> — THE INVISIBLE STUFF
+  ========================
+  Nothing in <head> shows up on the page.
+  It contains METADATA (info ABOUT the page):
+  - character set
+  - page title (shown on the browser tab)
+  - links to CSS files
+-->
+<head>
+  <!-- 
+    <meta charset="UTF-8">  sets the character encoding.
+    UTF-8 supports almost every character and emoji in the world.
+    Without this, special characters (like ñ, ü, ♥) might break.
+  -->
+  <meta charset="UTF-8">
+
+  <!-- 
+    <meta name="viewport" ...>  makes the page responsive on mobile.
+    width=device-width  =  match the screen's width
+    initial-scale=1.0   =  don't zoom in or out by default
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    <title>  shows up in the browser tab, not on the page itself.
+    Change this to match your exam topic.
+  -->
+  <title>CHANGE ME — Page Title</title>
+
+  <!-- 
+    <link rel="stylesheet" href="style.css">  connects this HTML
+    file to the external CSS file.  The browser reads style.css
+    and applies all the styles to this page.
+    
+    WHY external CSS?  So multiple HTML pages can share ONE stylesheet.
+    Change a style once → it updates everywhere.
+  -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+  ========================
+  <body> — THE VISIBLE STUFF
+  ========================
+  Everything the user SEES goes inside <body>.
+-->
+<body>
+
+  <!-- 
+    .wrapper centers everything and sets a max-width.
+    See style.css for the explanation of margin: 0 auto.
+  -->
+  <div class="wrapper">
+
+    <!-- ============================
+         SECTION 1: HEADER
+         ============================
+         <header> is a SEMANTIC element.
+         Use it for the top banner/title area.
+         
+         CHANGE the text inside <h1> to match your exam question.
+    -->
+    <header class="site-header">
+      <h1>CHANGE ME — Header Title</h1>
+      <!-- 
+        <h1> = the most important heading on the page.
+        Every page should have exactly ONE <h1>.
+        Use <h2>, <h3>, etc. for subheadings.
+      -->
+    </header>
+
+    <!-- ============================
+         SECTION 2: TWO-COLUMN CONTENT
+         ============================
+         <main> wraps the primary content of the page.
+         class="content" triggers display: flex in CSS,
+         which places the two <section>s side by side.
+    -->
+    <main class="content">
+
+      <!-- LEFT COLUMN -->
+      <section class="left-col">
+        <!--
+          CHANGE ME: Put your left-column content here.
+          
+          Common things that go here (based on exam patterns):
+          - A list of links       → use <ul class="nav-links">
+          - A bulleted list       → use <ul class="content-list">
+          - Headings + paragraphs → use <h2> + <p>
+          
+          See the example files for complete code.
+        -->
+        <h2 class="col-heading">CHANGE ME — Left Heading</h2>
+        <p class="col-paragraph">CHANGE ME — Left content goes here.</p>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <section class="right-col">
+        <!--
+          CHANGE ME: Put your right-column content here.
+          
+          Common things that go here (based on exam patterns):
+          - A form                → use <form class="content-form">
+          - A paragraph           → use <p class="col-paragraph">
+          - Colored/highlighted   → use <div class="highlight-text">
+          - An image              → use <img src="..." alt="...">
+          
+          See the example files for complete code.
+        -->
+        <h2 class="col-heading">CHANGE ME — Right Heading</h2>
+        <p class="col-paragraph">CHANGE ME — Right content goes here.</p>
+      </section>
+
+    </main>
+    <!-- 
+      WHY </main> closes here:  The two <section>s are INSIDE <main>,
+      so they become flex children and sit side by side.
+      The footer is OUTSIDE <main>, so it goes below on its own row.
+    -->
+
+    <!-- ============================
+         SECTION 3: FOOTER
+         ============================
+         <footer> is a semantic element for the bottom of the page.
+         
+         CHANGE the text inside <h2> and <p> to match your exam.
+    -->
+    <footer class="site-footer">
+      <h2>CHANGE ME — Footer Title</h2>
+      <p>CHANGE ME — Describe what this website is all about</p>
+    </footer>
+
+  </div>
+  <!-- End of .wrapper -->
+
+</body>
+</html>
+
+<!--
+  ============================================================
+  QUICK REFERENCE — HTML ELEMENTS USED IN THIS TEMPLATE
+  ============================================================
+  
+  ELEMENT         | WHAT IT DOES
+  ─────────────────────────────────────────────────────────────
+  <!DOCTYPE html> | Declares HTML5 mode
+  <html>          | Root element (everything goes inside)
+  <head>          | Invisible metadata (title, CSS links, charset)
+  <body>          | Visible page content
+  <div>           | Generic container (no semantic meaning)
+  <header>        | Semantic: top of page / section
+  <main>          | Semantic: primary content area
+  <section>       | Semantic: a distinct section of content
+  <footer>        | Semantic: bottom of page / section
+  <h1> to <h6>    | Headings (h1 = biggest/most important)
+  <p>             | Paragraph text
+  <ul>            | Unordered (bulleted) list
+  <li>            | List item (goes inside <ul> or <ol>)
+  <a href="...">  | Hyperlink (clickable link)
+  <form>          | Groups form inputs together
+  <input>         | Text field, checkbox, radio, etc.
+  <textarea>      | Multi-line text input
+  <button>        | Clickable button
+  <img>           | Image (self-closing, no </img> needed)
+  <link>          | Links external files (CSS) in <head>
+  <meta>          | Metadata tags in <head>
+  ============================================================
+-->
